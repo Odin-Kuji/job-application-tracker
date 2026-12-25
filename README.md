@@ -2,6 +2,12 @@
 
 A lightweight React application for organizing and tracking job applications throughout the recruitment process.
 
+## Live Demo
+
+[Try the live application](https://job-application-tracker-roan-six.vercel.app/)
+ 
+The application is deployed on Vercel and can be used directly in the browser without installation.
+
 ## Overview
 
 The Job Application Tracker provides a centralized interface for managing job applications, monitoring their progress, and keeping application data organized.
