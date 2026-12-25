@@ -8,6 +8,10 @@ A lightweight React application for organizing and tracking job applications thr
  
 The application is deployed on Vercel and can be used directly in the browser without installation.
 
+## Application Preview
+
+![Job Application Tracker Dashboard](screenshots/dashboard.png)
+
 ## Overview
 
 The Job Application Tracker provides a centralized interface for managing job applications, monitoring their progress, and keeping application data organized.
